@@ -1,0 +1,26 @@
+{
+  "agent_name": "Email Resource Agent",
+  "agent_id": "69994fab93fc697812ccae91",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "EmailResourceResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "status": {"type": "string"},
+          "message": {"type": "string"},
+          "email_sent_to": {"type": "string"},
+          "resources_count": {"type": "string"},
+          "subject_line": {"type": "string"}
+        },
+        "required": ["status", "message", "email_sent_to", "resources_count", "subject_line"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

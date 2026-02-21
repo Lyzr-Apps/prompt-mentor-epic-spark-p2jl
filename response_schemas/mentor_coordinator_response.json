@@ -1,0 +1,138 @@
+{
+  "agent_name": "Mentor Coordinator",
+  "agent_id": "69994f68cfb4f05aa49ea84b",
+  "description": "Orchestrates the learning session generation by routing to sub-agents for prompt creation, resource curation, and skill assessment, then aggregates into a unified personalized learning path",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "session_overview": "string",
+    "learning_path": [
+      {
+        "step": "string",
+        "title": "string",
+        "description": "string",
+        "estimated_time": "string",
+        "difficulty": "string"
+      }
+    ],
+    "exercises": [
+      {
+        "title": "string",
+        "instructions": "string",
+        "prompt_template": "string",
+        "expected_output": "string",
+        "difficulty": "string",
+        "estimated_time": "string",
+        "tips": "string"
+      }
+    ],
+    "resources": [
+      {
+        "title": "string",
+        "source": "string",
+        "url": "string",
+        "type": "string",
+        "description": "string",
+        "relevance_score": "string",
+        "difficulty_level": "string"
+      }
+    ],
+    "skill_assessment": {
+      "overall_proficiency": "string",
+      "strengths": [
+        "string"
+      ],
+      "improvement_areas": [
+        "string"
+      ],
+      "recommendations": [
+        "string"
+      ],
+      "feedback": "string",
+      "next_steps": "string",
+      "skill_scores": [
+        {
+          "skill_name": "string",
+          "score": "string",
+          "trend": "string"
+        }
+      ]
+    },
+    "milestones": [
+      {
+        "title": "string",
+        "description": "string",
+        "target_date": "string",
+        "status": "string",
+        "linked_skills": "string"
+      }
+    ],
+    "welcome_message": "string"
+  },
+  "example_response": {
+    "session_overview": "sample string",
+    "learning_path": [
+      {
+        "step": "sample string",
+        "title": "sample string",
+        "description": "sample string",
+        "estimated_time": "sample string",
+        "difficulty": "sample string"
+      }
+    ],
+    "exercises": [
+      {
+        "title": "sample string",
+        "instructions": "sample string",
+        "prompt_template": "sample string",
+        "expected_output": "sample string",
+        "difficulty": "sample string",
+        "estimated_time": "sample string",
+        "tips": "sample string"
+      }
+    ],
+    "resources": [
+      {
+        "title": "sample string",
+        "source": "sample string",
+        "url": "sample string",
+        "type": "sample string",
+        "description": "sample string",
+        "relevance_score": "sample string",
+        "difficulty_level": "sample string"
+      }
+    ],
+    "skill_assessment": {
+      "overall_proficiency": "sample string",
+      "strengths": [
+        "sample string"
+      ],
+      "improvement_areas": [
+        "sample string"
+      ],
+      "recommendations": [
+        "sample string"
+      ],
+      "feedback": "sample string",
+      "next_steps": "sample string",
+      "skill_scores": [
+        {
+          "skill_name": "sample string",
+          "score": "sample string",
+          "trend": "sample string"
+        }
+      ]
+    },
+    "milestones": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "target_date": "sample string",
+        "status": "sample string",
+        "linked_skills": "sample string"
+      }
+    ],
+    "welcome_message": "sample string"
+  }
+}

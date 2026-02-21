@@ -1,0 +1,22 @@
+{
+  "agent_name": "Email Resource Agent",
+  "agent_id": "69994fab93fc697812ccae91",
+  "description": "Sends curated learning resources and personalized study materials to the student's email via Gmail",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "message": "string",
+    "email_sent_to": "string",
+    "resources_count": "string",
+    "subject_line": "string"
+  },
+  "example_response": {
+    "status": "sample string",
+    "message": "sample string",
+    "email_sent_to": "sample string",
+    "resources_count": "sample string",
+    "subject_line": "sample string"
+  }
+}

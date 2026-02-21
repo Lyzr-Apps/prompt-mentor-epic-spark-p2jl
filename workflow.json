@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Student Input", "nodeCategory": "input"},
+    {"id": "mentor_coordinator", "type": "Agent", "label": "Mentor Coordinator", "nodeCategory": "agent"},
+    {"id": "prompt_generation", "type": "Agent", "label": "Prompt Generation Agent", "nodeCategory": "agent"},
+    {"id": "resource_curation", "type": "Agent", "label": "Resource Curation Agent", "nodeCategory": "agent"},
+    {"id": "skill_assessment", "type": "Agent", "label": "Skill Assessment Agent", "nodeCategory": "agent"},
+    {"id": "email_resource", "type": "Agent", "label": "Email Resource Agent", "nodeCategory": "agent"},
+    {"id": "calendar_scheduling", "type": "Agent", "label": "Calendar Scheduling Agent", "nodeCategory": "agent"},
+    {"id": "github_exercise", "type": "Agent", "label": "GitHub Exercise Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "mentor_coordinator"},
+    {"source": "mentor_coordinator", "target": "prompt_generation"},
+    {"source": "mentor_coordinator", "target": "resource_curation"},
+    {"source": "mentor_coordinator", "target": "skill_assessment"},
+    {"source": "mentor_coordinator", "target": "email_resource"},
+    {"source": "email_resource", "target": "calendar_scheduling"},
+    {"source": "calendar_scheduling", "target": "github_exercise"},
+    {"source": "github_exercise", "target": "output_node"}
+  ]
+}

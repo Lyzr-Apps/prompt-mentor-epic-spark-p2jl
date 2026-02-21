@@ -1,0 +1,55 @@
+{
+  "agent_name": "Skill Assessment Agent",
+  "agent_id": "69994f51fc4ac560ff1863b4",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "SkillAssessmentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "overall_proficiency": {"type": "string"},
+          "strengths": {"type": "array", "items": {"type": "string"}},
+          "improvement_areas": {"type": "array", "items": {"type": "string"}},
+          "recommendations": {"type": "array", "items": {"type": "string"}},
+          "milestones": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {"type": "string"},
+                "description": {"type": "string"},
+                "target_date": {"type": "string"},
+                "status": {"type": "string"},
+                "linked_skills": {"type": "string"}
+              },
+              "required": ["title", "description", "target_date", "status", "linked_skills"],
+              "additionalProperties": false
+            }
+          },
+          "feedback": {"type": "string"},
+          "next_steps": {"type": "string"},
+          "skill_scores": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "skill_name": {"type": "string"},
+                "score": {"type": "string"},
+                "trend": {"type": "string"}
+              },
+              "required": ["skill_name", "score", "trend"],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": ["overall_proficiency", "strengths", "improvement_areas", "recommendations", "milestones", "feedback", "next_steps", "skill_scores"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

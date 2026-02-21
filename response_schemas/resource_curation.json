@@ -1,0 +1,40 @@
+{
+  "agent_name": "Resource Curation Agent",
+  "agent_id": "69994f50db37e68c87a52c7f",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ResourceCurationResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "resources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {"type": "string"},
+                "source": {"type": "string"},
+                "url": {"type": "string"},
+                "type": {"type": "string"},
+                "description": {"type": "string"},
+                "relevance_score": {"type": "string"},
+                "difficulty_level": {"type": "string"}
+              },
+              "required": ["title", "source", "url", "type", "description", "relevance_score", "difficulty_level"],
+              "additionalProperties": false
+            }
+          },
+          "learning_path_suggestion": {"type": "string"},
+          "key_topics_covered": {"type": "string"}
+        },
+        "required": ["resources", "learning_path_suggestion", "key_topics_covered"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

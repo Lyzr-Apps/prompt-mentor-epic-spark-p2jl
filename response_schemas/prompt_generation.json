@@ -1,0 +1,40 @@
+{
+  "agent_name": "Prompt Generation Agent",
+  "agent_id": "69994f50cfb4f05aa49ea849",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "PromptGenerationResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "exercises": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {"type": "string"},
+                "instructions": {"type": "string"},
+                "prompt_template": {"type": "string"},
+                "expected_output": {"type": "string"},
+                "difficulty": {"type": "string"},
+                "estimated_time": {"type": "string"},
+                "tips": {"type": "string"}
+              },
+              "required": ["title", "instructions", "prompt_template", "expected_output", "difficulty", "estimated_time", "tips"],
+              "additionalProperties": false
+            }
+          },
+          "skill_focus": {"type": "string"},
+          "recommended_order": {"type": "string"}
+        },
+        "required": ["exercises", "skill_focus", "recommended_order"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agent_name": "Calendar Scheduling Agent",
+  "agent_id": "69994facfc4ac560ff1863bb",
+  "description": "Creates study session events on Google Calendar with topic details, duration, and learning objectives",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "message": "string",
+    "event_title": "string",
+    "event_date": "string",
+    "event_duration": "string",
+    "calendar_name": "string"
+  },
+  "example_response": {
+    "status": "sample string",
+    "message": "sample string",
+    "event_title": "sample string",
+    "event_date": "sample string",
+    "event_duration": "sample string",
+    "calendar_name": "sample string"
+  }
+}

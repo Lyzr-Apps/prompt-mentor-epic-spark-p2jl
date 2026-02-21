@@ -1,0 +1,36 @@
+{
+  "agents": {
+    "mentor_coordinator": {
+      "agent_id": "69994f68cfb4f05aa49ea84b",
+      "type": "manager",
+      "managed_agents": ["69994f50cfb4f05aa49ea849", "69994f50db37e68c87a52c7f", "69994f51fc4ac560ff1863b4"]
+    },
+    "prompt_generation": {
+      "agent_id": "69994f50cfb4f05aa49ea849",
+      "type": "sub-agent"
+    },
+    "resource_curation": {
+      "agent_id": "69994f50db37e68c87a52c7f",
+      "type": "sub-agent"
+    },
+    "skill_assessment": {
+      "agent_id": "69994f51fc4ac560ff1863b4",
+      "type": "sub-agent"
+    },
+    "email_resource": {
+      "agent_id": "69994fab93fc697812ccae91",
+      "type": "independent",
+      "tools": ["GMAIL_SEND_EMAIL"]
+    },
+    "calendar_scheduling": {
+      "agent_id": "69994facfc4ac560ff1863bb",
+      "type": "independent",
+      "tools": ["GOOGLECALENDAR_CREATE_EVENT", "GOOGLECALENDAR_LIST_CALENDARS"]
+    },
+    "github_exercise": {
+      "agent_id": "69994fadfc4ac560ff1863bd",
+      "type": "independent",
+      "tools": ["GITHUB_CREATE_AN_ISSUE", "GITHUB_CREATE_A_REPOSITORY_FOR_THE_AUTHENTICATED_USER"]
+    }
+  }
+}

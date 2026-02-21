@@ -1,0 +1,27 @@
+{
+  "agent_name": "GitHub Exercise Agent",
+  "agent_id": "69994fadfc4ac560ff1863bd",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "GitHubExerciseResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "status": {"type": "string"},
+          "message": {"type": "string"},
+          "repository_name": {"type": "string"},
+          "repository_url": {"type": "string"},
+          "issues_created": {"type": "string"},
+          "exercise_titles": {"type": "array", "items": {"type": "string"}}
+        },
+        "required": ["status", "message", "repository_name", "repository_url", "issues_created", "exercise_titles"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

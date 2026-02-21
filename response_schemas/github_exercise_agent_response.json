@@ -1,0 +1,28 @@
+{
+  "agent_name": "GitHub Exercise Agent",
+  "agent_id": "69994fadfc4ac560ff1863bd",
+  "description": "Creates or updates practice exercise files in the student's GitHub repository with instructions, starter templates, and submission guidelines",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "message": "string",
+    "repository_name": "string",
+    "repository_url": "string",
+    "issues_created": "string",
+    "exercise_titles": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "status": "sample string",
+    "message": "sample string",
+    "repository_name": "sample string",
+    "repository_url": "sample string",
+    "issues_created": "sample string",
+    "exercise_titles": [
+      "sample string"
+    ]
+  }
+}

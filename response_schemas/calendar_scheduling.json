@@ -1,0 +1,27 @@
+{
+  "agent_name": "Calendar Scheduling Agent",
+  "agent_id": "69994facfc4ac560ff1863bb",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "CalendarSchedulingResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "status": {"type": "string"},
+          "message": {"type": "string"},
+          "event_title": {"type": "string"},
+          "event_date": {"type": "string"},
+          "event_duration": {"type": "string"},
+          "calendar_name": {"type": "string"}
+        },
+        "required": ["status", "message", "event_title", "event_date", "event_duration", "calendar_name"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

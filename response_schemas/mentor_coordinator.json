@@ -1,0 +1,113 @@
+{
+  "agent_name": "Mentor Coordinator",
+  "agent_id": "69994f68cfb4f05aa49ea84b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "MentorCoordinatorResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "session_overview": {"type": "string"},
+          "learning_path": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "step": {"type": "string"},
+                "title": {"type": "string"},
+                "description": {"type": "string"},
+                "estimated_time": {"type": "string"},
+                "difficulty": {"type": "string"}
+              },
+              "required": ["step", "title", "description", "estimated_time", "difficulty"],
+              "additionalProperties": false
+            }
+          },
+          "exercises": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {"type": "string"},
+                "instructions": {"type": "string"},
+                "prompt_template": {"type": "string"},
+                "expected_output": {"type": "string"},
+                "difficulty": {"type": "string"},
+                "estimated_time": {"type": "string"},
+                "tips": {"type": "string"}
+              },
+              "required": ["title", "instructions", "prompt_template", "expected_output", "difficulty", "estimated_time", "tips"],
+              "additionalProperties": false
+            }
+          },
+          "resources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {"type": "string"},
+                "source": {"type": "string"},
+                "url": {"type": "string"},
+                "type": {"type": "string"},
+                "description": {"type": "string"},
+                "relevance_score": {"type": "string"},
+                "difficulty_level": {"type": "string"}
+              },
+              "required": ["title", "source", "url", "type", "description", "relevance_score", "difficulty_level"],
+              "additionalProperties": false
+            }
+          },
+          "skill_assessment": {
+            "type": "object",
+            "properties": {
+              "overall_proficiency": {"type": "string"},
+              "strengths": {"type": "array", "items": {"type": "string"}},
+              "improvement_areas": {"type": "array", "items": {"type": "string"}},
+              "recommendations": {"type": "array", "items": {"type": "string"}},
+              "feedback": {"type": "string"},
+              "next_steps": {"type": "string"},
+              "skill_scores": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "skill_name": {"type": "string"},
+                    "score": {"type": "string"},
+                    "trend": {"type": "string"}
+                  },
+                  "required": ["skill_name", "score", "trend"],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": ["overall_proficiency", "strengths", "improvement_areas", "recommendations", "feedback", "next_steps", "skill_scores"],
+            "additionalProperties": false
+          },
+          "milestones": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {"type": "string"},
+                "description": {"type": "string"},
+                "target_date": {"type": "string"},
+                "status": {"type": "string"},
+                "linked_skills": {"type": "string"}
+              },
+              "required": ["title", "description", "target_date", "status", "linked_skills"],
+              "additionalProperties": false
+            }
+          },
+          "welcome_message": {"type": "string"}
+        },
+        "required": ["session_overview", "learning_path", "exercises", "resources", "skill_assessment", "milestones", "welcome_message"],
+        "additionalProperties": false
+      }
+    }
+  }
+}
